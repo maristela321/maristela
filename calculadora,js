@@ -1,0 +1,11 @@
+const readline = require('readline').createIntererface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+readline.question('Digite o primeiro número,depois tecle Enter: ', numeroum => {
+readline.question('Digite o segundo número,depois tecle Enter: ', numerodois => {
+    console.log("A some é: ", parseInt(numeroum) + parseInt(numerodois));
+    readline.close();
+});
+});
